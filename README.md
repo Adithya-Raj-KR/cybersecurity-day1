@@ -30,7 +30,7 @@ This repository contains my Day 1 learning notes on Cybersecurity, Security Oper
 
 ## Practical Work
 
-* Analyzed phishing examples and identified key indicators
+
 * Practiced basic Git commands and repository workflow
 
 ---
